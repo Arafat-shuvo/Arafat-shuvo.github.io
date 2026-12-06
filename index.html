@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Arafat Hossain — AI & Machine Learning</title>
+<meta name="description" content="Portfolio of Md Arafat Hossain, an AI and machine learning enthusiast based in Dhaka, Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F5F8;--surface:#fff;--ink:#0E1A2B;--mute:#55627A;--line:#D5DBE5;--accent:#2540F5;--on-accent:#fff;
+--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Hanken Grotesk','Segoe UI',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1220;--surface:#111A2C;--ink:#E8EDF7;--mute:#9AA7BF;--line:#22304A;--accent:#8FA2FF;--on-accent:#0B1220}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{position:absolute;inset:0 0 auto 0;z-index:3}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+header.top b{font:800 1.05rem var(--display);letter-spacing:-.01em}
+nav a{margin-left:22px;text-decoration:none;color:var(--mute);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px;padding-top:120px;pointer-events:none}
+.hero .wrap *{pointer-events:auto}
+h1{font:800 clamp(3rem,11vw,7.5rem)/.92 var(--display);letter-spacing:-.04em;margin:0 0 28px}
+.lead{max-width:34rem;font-size:1.2rem;color:var(--mute);margin:0 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-1px)}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--display);letter-spacing:-.025em;margin:0 0 28px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin:0 0 1em;max-width:34rem}
+.facts{display:grid;gap:0;align-content:start;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--mute)}
+.facts b{font-weight:600;text-align:right}
+.repo{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.repo:last-child{border-bottom:1px solid var(--line)}
+.repo h3{font:800 1.35rem var(--display);letter-spacing:-.015em;margin:0}
+.repo:hover h3{color:var(--accent)}
+.repo p{grid-column:1;margin:0;color:var(--mute);max-width:40rem}
+.repo small{grid-row:1/3;grid-column:2;align-self:center;color:var(--mute);text-align:right;white-space:nowrap}
+.note{color:var(--mute)}
+.contact .big{display:inline-block;font:800 clamp(1.4rem,5vw,3rem)/1.1 var(--display);letter-spacing:-.03em;text-decoration-thickness:3px;text-underline-offset:8px;word-break:break-all}
+.contact ul{list-style:none;margin:28px 0 0;padding:0;display:flex;gap:24px;flex-wrap:wrap}
+footer{padding:32px 0;color:var(--mute);font-size:.95rem}
+@media (max-width:720px){.about{grid-template-columns:1fr;gap:32px}.hero{min-height:86vh}nav a{margin-left:14px}.repo{grid-template-columns:1fr}.repo small{grid-row:auto;grid-column:1;text-align:left}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><b>Arafat Hossain</b><nav aria-label="Main"><a href="#about">About</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
+
+<main>
+<div class="hero">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1>Md Arafat<br>Hossain</h1>
+<p class="lead">I explore artificial intelligence and machine learning, and build things with them from Dhaka, Bangladesh.</p>
+<div class="cta"><a class="btn fill" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+</div>
+
+<section id="about"><div class="wrap about">
+<div>
+<h2>About me</h2>
+<p>I’m an enthusiast of artificial intelligence and machine learning, drawn to how quickly the field is moving and what it makes possible.</p>
+<p>I learn by building: small experiments, tools and prototypes, shared openly on GitHub. I’m open to new roles, collaborations and interesting problems.</p>
+</div>
+<div class="facts">
+<div><span>Based in</span><b>Dhaka, Bangladesh</b></div>
+<div><span>Focus</span><b>AI and machine learning</b></div>
+<div><span>Public repositories</span><b id="repoCount">100+</b></div>
+<div><span>Availability</span><b>Open to work</b></div>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Projects</h2>
+<p class="note" id="status">Loading my latest work from GitHub…</p>
+<div id="repos"></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<a class="big" href="mailto:info.arafat.me@gmail.com">info.arafat.me@gmail.com</a>
+<ul>
+<li><a href="https://github.com/Arafat-shuvo" rel="noopener">GitHub</a></li>
+<li><a href="https://md-arafat-hossain.netlify.app/" rel="noopener">Blog and website</a></li>
+</ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Md Arafat Hossain</div></footer>
+
+<script>
+(function(){
+ document.getElementById('yr').textContent=new Date().getFullYear();
+
+ /* Project list, pulled live from GitHub so it never goes stale */
+ var box=document.getElementById('repos'),st=document.getElementById('status');
+ fetch('https://api.github.com/users/Arafat-shuvo/repos?per_page=100&sort=updated')
+  .then(function(r){if(!r.ok)throw 0;return r.json()})
+  .then(function(list){
+   document.getElementById('repoCount').textContent=list.length>=100?'100+':String(list.length);
+   var rs=list.filter(function(r){return !r.fork&&r.name.toLowerCase()!=='arafat-shuvo'&&r.name.toLowerCase()!=='arafat-shuvo.github.io'})
+    .sort(function(a,b){return (b.stargazers_count-a.stargazers_count)||(new Date(b.pushed_at)-new Date(a.pushed_at))}).slice(0,8);
+   if(!rs.length)throw 0;
+   st.remove();
+   rs.forEach(function(r){
+    var a=document.createElement('a');a.className='repo';a.href=r.html_url;a.rel='noopener';
+    var h=document.createElement('h3');h.textContent=r.name.replace(/[-_]/g,' ');
+    var p=document.createElement('p');p.textContent=r.description||'Open the repository to see the code and notes.';
+    var s=document.createElement('small');
+    s.textContent=[r.language,r.stargazers_count?('★ '+r.stargazers_count):''].filter(Boolean).join('  ');
+    a.appendChild(h);a.appendChild(p);a.appendChild(s);box.appendChild(a);
+   });
+  })
+  .catch(function(){
+   st.innerHTML='I couldn’t load the project list right now. See everything on <a href="https://github.com/Arafat-shuvo?tab=repositories">GitHub</a>.';
+  });
+
+ /* Hero: a small network that reacts to the pointer */
+ var c=document.getElementById('net'),x=c.getContext('2d'),W,H,N=[],m={x:-999,y:-999},
+  reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function size(){
+  var d=Math.min(devicePixelRatio||1,2),b=c.parentNode.getBoundingClientRect();
+  W=b.width;H=b.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+  var n=Math.round(Math.min(70,W*H/14000));N=[];
+  for(var i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});
+ }
+ function draw(){
+  var col=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim()||'#2540F5';
+  x.clearRect(0,0,W,H);x.strokeStyle=col;x.fillStyle=col;
+  for(var i=0;i<N.length;i++){
+   var p=N[i];
+   if(!reduce){
+    p.x+=p.vx;p.y+=p.vy;
+    if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+    var dx=m.x-p.x,dy=m.y-p.y,dd=Math.sqrt(dx*dx+dy*dy);
+    if(dd<180&&dd>1){p.x+=dx/dd*.6;p.y+=dy/dd*.6}
+   }
+   for(var j=i+1;j<N.length;j++){
+    var q=N[j],ex=p.x-q.x,ey=p.y-q.y,e=Math.sqrt(ex*ex+ey*ey);
+    if(e<130){x.globalAlpha=(1-e/130)*.5;x.lineWidth=1;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}
+   }
+   x.globalAlpha=.8;x.beginPath();x.arc(p.x,p.y,2.2,0,6.283);x.fill();
+  }
+  x.globalAlpha=1;
+  if(!reduce)requestAnimationFrame(draw);
+ }
+ size();draw();
+ addEventListener('resize',function(){size();if(reduce)draw()});
+ c.parentNode.addEventListener('pointermove',function(e){var b=c.getBoundingClientRect();m.x=e.clientX-b.left;m.y=e.clientY-b.top});
+ c.parentNode.addEventListener('pointerleave',function(){m.x=m.y=-999});
+})();
+</script>
+</body>
+</html>
