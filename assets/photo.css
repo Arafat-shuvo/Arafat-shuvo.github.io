@@ -1,5 +1,8 @@
 .portrait{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
-.about-photo{width:min(100%,340px);margin-bottom:28px;border:1px solid var(--rline);border-radius:6px;background:radial-gradient(90% 80% at 50% 25%,rgba(225,29,46,.38),transparent 70%),linear-gradient(180deg,#160608,#0c0c0e);padding:12px 12px 0;overflow:hidden}
+.about-photo{position:relative;width:min(100%,340px);min-height:300px;margin-bottom:28px;border:1px solid var(--rline);border-radius:6px;background:radial-gradient(90% 80% at 50% 25%,rgba(225,29,46,.38),transparent 70%),linear-gradient(180deg,#160608,#0c0c0e);padding:12px 12px 0;overflow:hidden}
+.about-photo::before{content:"AH";position:absolute;inset:0;display:grid;place-items:center;font:400 5.5rem var(--display);letter-spacing:.04em;color:rgba(225,29,46,.4)}
+.about-photo.ok::before{display:none}
+.about-photo .portrait{position:relative;z-index:1}
 
 /* stats: number must not inherit the small label style */
 .hs b span{font:inherit;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit}
