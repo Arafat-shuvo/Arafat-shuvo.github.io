@@ -1,2 +1,33 @@
-.portrait{display:block;width:100%;height:auto}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
 .about-photo{width:min(100%,340px);margin-bottom:28px;border:1px solid var(--rline);border-radius:6px;background:radial-gradient(90% 80% at 50% 25%,rgba(225,29,46,.38),transparent 70%),linear-gradient(180deg,#160608,#0c0c0e);padding:12px 12px 0;overflow:hidden}
+
+/* hero composition like the reference design */
+.hero{min-height:clamp(680px,96vh,900px)}
+.ghost{top:78px;transform:scaleY(2.1);transform-origin:50% 0}
+.hgrid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr) 210px}
+.hero .portrait{align-self:end;justify-self:center;width:100%;max-width:560px;margin-left:-6%}
+
+@media (max-width:900px){
+ .hero{display:block;position:relative;height:clamp(620px,160vw,900px);min-height:0}
+ .ghost{top:66px;font-size:23.5vw;transform:scaleY(2.1);transform-origin:50% 0}
+ .hero .wrap.hgrid{position:absolute;inset:0;display:block;max-width:none;padding:0}
+ .hero .portrait{position:absolute;right:-10%;bottom:0;width:80%;max-width:none;margin:0;order:0}
+ .htext{position:absolute;left:0;bottom:0;width:62%;z-index:3;padding:34px 8px 22px 18px;background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 94%,transparent) 0,color-mix(in srgb,var(--bg) 70%,transparent) 70%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 30px);mask-image:linear-gradient(180deg,transparent,#000 30px)}
+ .hello{font-size:clamp(1.7rem,7.4vw,2.6rem)}
+ .hero h1{font-size:clamp(2.1rem,10.4vw,4rem);line-height:.96;margin-bottom:10px}
+ .role{font-size:.56rem;letter-spacing:.09em;line-height:1.5;margin-bottom:8px}
+ .lead{font-size:.72rem;line-height:1.5;margin-bottom:10px;max-width:none}
+ .avail{font-size:.56rem;letter-spacing:.1em;margin:0}
+ .cta{display:none}
+ .hstats{position:absolute;right:12px;top:auto;bottom:22px;width:25%;z-index:3;display:block;padding:2px 8px;gap:0;border-radius:4px;background:color-mix(in srgb,var(--bg) 55%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+ .callout{display:none}
+ .hs{display:block;padding:7px 0;border-top:1px solid var(--line)}
+ .hs:first-child{border-top:0}
+ .hs b{display:block;font-size:1.7rem}
+ .hs span{font-size:.5rem;letter-spacing:.1em}
+ .pcards{grid-template-columns:repeat(3,1fr);gap:10px}
+ .pm{grid-template-columns:auto 1fr;gap:0 8px;margin-top:10px}
+ .pm .n{font-size:1.5rem;grid-row:1/3}
+ .pm h3{font-size:.52rem;letter-spacing:.06em}
+ .pm small,.pm .arr{display:none}
+}
